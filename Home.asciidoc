@@ -1,0 +1,61 @@
+Welcome to the git_practice wiki!
+This is the repo to test if you can fluently use Git & Github!
+
+# Here are the things you need to do:
+1. Fork this repo and clone it in your local.  
+   **All of the following steps are executed in your own repo!**
+2. Run the "main.cpp" file. It will be compiled as an executable binary file and output "Hello World!".
+3. Add a new cpp source file called "algo.hpp" under the "include" folder.
+   Paste the following code in "algo.hpp" file:
+   ```c++
+#ifndef _ALGO_H_
+#define _ALGO_H_
+
+/**
+ * @brief           find the Greatest Common Divisor
+ * @param[in]       a: one of the integer
+ * @param[in]       b: one of the integer
+ * @return          int
+ * @retval          
+ */
+extern int gcd(int a,int b);
+
+#endif
+   ```
+
+4. Add a new cpp source file called "algo.cpp" under the "src" folder.  
+Paste the following code in your new file:
+   ```c++
+   #include "../include/algo.hpp"
+
+/**
+ * @brief           find the Greatest Common Divisor
+ * @param[in]       a: one of the integer
+ * @param[in]       b: one of the integer
+ * @return          int
+ * @retval          
+ */
+int gcd(int a,int b);
+
+/**
+ * @brief           find the Greatest Common Divisor
+ * @param[in]       a: one of the integer
+ * @param[in]       b: one of the integer
+ * @return          int
+ * @retval          
+ */
+int gcd(int a,int b) {
+    int r;
+    while (a%b!=0)
+    {
+        r=a%b;
+        a=b;
+        b=r;    
+    }
+    return b; 
+}
+   ```
+   Push to GitHub.
+5. Create a new branch. Push to GitHub.
+6. 
+
