@@ -110,8 +110,8 @@ int lcmm(int a, int b)
 // code from "modify_algo"
    ```
    Upload to GitHub.  
-7. At github, create the Pull Request from branch "dev" to branch "master". And then merge it.
-8. At github, create the Pull Request from branch "modify_algo" to branch "master". And then merge it. Assume the code that existed in "master" is the right one. 
+7. At github, create the Pull Request from branch "dev" to branch "master". And then merge it. **Do not delete this branch!**
+8. At github, create the Pull Request from branch "modify_algo" to branch "master". And then merge it. Assume the code that existed in "master" is the right one. **Do not delete this branch!**
 9. At local, go to branch "master", add a new cpp hearder file called "algo.hpp" under the "include" folder.
 10. Add a new cpp source file called "algo.cpp" under the "src" folder.  
 Paste the following code into your new file:
@@ -138,4 +138,5 @@ int lcm(int a, int b)
         return a/gcd(a,b)*b;
 }
    ```
-11. create a function to output "hello world" at the end of "algo.cpp". Upload to Github.
+11. create a function to output "hello world" at the end of "algo.cpp". 
+Upload to Github with your own understanding. 
